@@ -11,7 +11,7 @@ En este **repositorio** se utiliza `jekyll` para desplegar el *blog*.
 ### Repositorios
 
 - Actividad 1.1
-  - [prueba_simon](github.com/simonn22/prueba_simon)
+  - [prueba_simon](https://github.com/simonn22/prueba_simon)
   - [Pull request](https://github.com/simonn22/prueba-pr-iaw_202627)
   - [Github pages IAW](https://simonn22.github.io/iaw/)
   - [Repositorio IAW](https://github.com/simonn22/iaw)
